@@ -1,0 +1,62 @@
+.container-cadastro {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+}
+
+.formulario-cadastro {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.grupo-formulario {
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-formulario label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.grupo-formulario input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.grupo-formulario input:disabled {
+    background-color: #f5f5f5;
+}
+
+.mensagem-erro {
+    background-color: #ffeaea;
+    color: #c00;
+    padding: 10px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.botao-enviar {
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.botao-enviar:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+.botao-enviar:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+}
